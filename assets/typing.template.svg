@@ -570,7 +570,7 @@
 .c51_6 { animation:kc51_6 24.7s linear infinite; }
 @keyframes kc52_0 { 0.0% { fill:var(--snake-level-0,#e8e3dc); } 69.586% { fill:var(--snake-level-0,#e8e3dc); } 69.636% { fill:var(--snake-head,#a16fc7); } 70.04% { fill:var(--snake-head,#a16fc7); } 71.255% { fill:var(--snake-body,#663399); } 73.684% { fill:var(--snake-mid,#7d46ad); } 78.138% { fill:var(--snake-tail,#593080); } 89.019% { fill:var(--snake-tail,#593080); } 89.069% { fill:var(--snake-level-0,#e8e3dc); } 100% { fill:var(--snake-level-0,#e8e3dc); } }
 .c52_0 { animation:kc52_0 24.7s linear infinite; }
-@keyframes kc52_1 { 0.0% { fill:var(--snake-level-1,#ded0e9); } 69.99000000000001% { fill:var(--snake-level-1,#ded0e9); } 70.04% { fill:var(--snake-head,#a16fc7); } 70.445% { fill:var(--snake-head,#a16fc7); } 71.66% { fill:var(--snake-body,#663399); } 74.089% { fill:var(--snake-mid,#7d46ad); } 78.543% { fill:var(--snake-tail,#593080); } 100% { fill:var(--snake-tail,#593080); } }
+@keyframes kc52_1 { 0.0% { fill:var(--snake-level-2,#c3a4da); } 69.99000000000001% { fill:var(--snake-level-2,#c3a4da); } 70.04% { fill:var(--snake-head,#a16fc7); } 70.445% { fill:var(--snake-head,#a16fc7); } 71.66% { fill:var(--snake-body,#663399); } 74.089% { fill:var(--snake-mid,#7d46ad); } 78.543% { fill:var(--snake-tail,#593080); } 100% { fill:var(--snake-tail,#593080); } }
 .c52_1 { animation:kc52_1 24.7s linear infinite; }
   
 </style>
@@ -583,7 +583,6 @@
   <rect class="c0_3" x="84.0" y="84.73076923076923" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
   <rect class="c0_4" x="84.0" y="104.3076923076923" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
   <rect class="c0_5" x="84.0" y="123.88461538461539" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
-  <rect class="c0_6" x="84.0" y="143.46153846153845" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
   <rect class="c1_0" x="103.57692307692308" y="26.0" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
   <rect class="c1_1" x="103.57692307692308" y="45.57692307692308" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
   <rect class="c1_2" x="103.57692307692308" y="65.15384615384616" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
@@ -942,8 +941,9 @@
   <rect class="c51_5" x="1082.423076923077" y="123.88461538461539" width="14" height="14" rx="2.5" fill="var(--snake-level-1,#ded0e9)"/>
   <rect class="c51_6" x="1082.423076923077" y="143.46153846153845" width="14" height="14" rx="2.5" fill="var(--snake-level-1,#ded0e9)"/>
   <rect class="c52_0" x="1102.0" y="26.0" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
-  <rect class="c52_1" x="1102.0" y="45.57692307692308" width="14" height="14" rx="2.5" fill="var(--snake-level-1,#ded0e9)"/>
-  <text class="lab" x="103.57692307692308" y="14">dec</text>
+  <rect class="c52_1" x="1102.0" y="45.57692307692308" width="14" height="14" rx="2.5" fill="var(--snake-level-2,#c3a4da)"/>
+  <rect class="c52_2" x="1102.0" y="65.15384615384616" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
+  <text class="lab" x="84.0" y="14">dec</text>
   <text class="lab" x="181.8846153846154" y="14">jan</text>
   <text class="lab" x="260.1923076923077" y="14">feb</text>
   <text class="lab" x="338.5" y="14">mar</text>
