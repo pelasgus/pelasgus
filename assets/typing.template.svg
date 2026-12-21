@@ -974,6 +974,7 @@
   <rect class="c51_5" x="1082.423076923077" y="123.88461538461539" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
   <rect class="c51_6" x="1082.423076923077" y="143.46153846153845" width="14" height="14" rx="2.5" fill="var(--snake-level-1,#ded0e9)"/>
   <rect class="c52_0" x="1102.0" y="26.0" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
+  <rect class="c52_1" x="1102.0" y="45.57692307692308" width="14" height="14" rx="2.5" fill="var(--snake-level-0,#e8e3dc)"/>
   <text class="lab" x="123.15384615384616" y="14">jan</text>
   <text class="lab" x="201.46153846153845" y="14">feb</text>
   <text class="lab" x="279.7692307692308" y="14">mar</text>
